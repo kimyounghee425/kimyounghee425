@@ -1,34 +1,3 @@
 ## Kim Yonghee
 
-- I see Developer Experience (DX) as an optimization problem—reducing cognitive load.
-- Interested in solving performance problems through UX, not just technical tweaks.
-- Building reliable automation and development pipelines that make complex systems easier to maintain.
-- Currently working with React, jQuery, and vanilla JavaScript.
-
-
----
-
-
-
-<p align="left">
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React%20Native-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/jQuery-000000?style=for-the-badge&logo=jquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vanilla%20JS-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-
-
-## Contact
-<p align="left">
-  <!-- Gmail -->
-  <a href="mailto:doctorsean0425@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <!-- Naver Mail -->
-  <a href="mailto:doctorsean@naver.com">
-    <img src="https://img.shields.io/badge/NAVER%20MAIL-03C75A?style=for-the-badge&logo=naver&logoColor=white" />
-  </a>
-</p>
+I want to build software people are willing to pay for
